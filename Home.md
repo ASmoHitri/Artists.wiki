@@ -1,9 +1,8 @@
 Project microservices:
-- urejanje skladb
-- upravljanje uporabnikov / naročnine
-- (plačilni sistem)
+- catalogs
+- subscriptions
+- uploader (binaries saving, handling)
+- player/streaming
 - priporočilni sistem
 - sistem za obveščanje
-- streaming
-- playlists
-- poizvedbe
+- (plačilni sistem)
